@@ -14,10 +14,10 @@ When building my own code (in Unity, Python, or any language/framework), I like 
 3. (optional) **Solution design**
 4. **Code**
 
-This order forces some good habits that all developers should strive to have. 
+This order forces some good habits that all developers should strive to have.
 
 ## **Designing and Documenting** 
-Designing and Documenting your code first allows you to architect the functional parts before getting into the nitty gritty development. Story-boarding is a common method used to design. Documentation should include all moving parts, and how they are expected to interact with one another. If you establish what your parts are before you start trying to make them, you will reduce future refactoring and rewriting.
+Designing and Documenting your code first allows you to architect the functional parts before getting into the nitty gritty development. Story-boarding is a common method used to design. Documentation should include all moving parts, and how they are expected to interact with one another. If you establish what your parts are before you start trying to make them, you will reduce future refactoring and rewriting. To even further minimize your need to refactor and rewrite code, you should try to follow the [S.O.L.I.D. principles of object oriented programming](https://en.wikipedia.org/wiki/SOLID).
 
 ## **Commenting** 
 Commenting your code second allows you to flesh out your design and ensure that it's doable. Writing 
@@ -84,16 +84,20 @@ private void Update()
 }
 ~~~
 
-Now my grounded check is only executed after the space bar is pressed (limiting my raycasts to jump attempts only). Now that I have a solution design, I can write my finalized code.
+## **Code**
+
+Now my grounded check is only executed after the space bar is pressed (limiting my raycasts to jump attempts only). Now that I have a solution design, I can write my finalized code. The final code output is very short, but I saved myself the need to refactor inefficient code and I have established the dependencies of this script.
 
 ~~~
 [SerializeField]
 private float raycastDistance;
 private void Update()
 {
+    //If a player presses the space bar, then:
     if(Input.GetKeyDown(KeyCode.Space)
     {
-        RaycastHit2D hit = Physics2D.Raycast(transform.position, Vector2.down, raycastDistance);
+        //If a player is grounded, add upward force to the rigid body
+        RaycastHit2D hit = Physics2D.Raycast(transform.position, Vector2.down, raycastDistance);        
         if (hit.collider != null)
         {
             rb2d.AddForce(Vector2.up * jumpForce)
