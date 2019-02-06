@@ -1,23 +1,16 @@
-# Documentation
-[Unity Documentation](https://docs.unity3d.com/Manual) is very thorough and should be the fist source of information when working on new things.
-
-All functional assets purchased through the asset store are required to have documentation. If you are working with a new asset from the asset store (even if it's Unity owned), it is a good idea to read through the documentation.
-
 # Development Process
 
-Development process for new programmers is often viewed as _unimportant_ and that it _comes naturally_. While it is often more fun to jump right into coding, 
+Development process for new programmers is often viewed as _unimportant_ and that it _happens automatically_. While it is often more fun to jump right into coding, for long-term projects it pays significant dividends to follow a robust process.
 
 When building my own code (in Unity, Python, or any language/framework), I like to develop in the following order:
 
-1. **Design and document**
+1. **Architectural Design**
 2. **Comment high-level functionality**
 3. (optional) **Solution design**
 4. **Code**
 
-This order forces some good habits that all developers should strive to have.
-
-## **Designing and Documenting** 
-Designing and Documenting your code first allows you to architect the functional parts before getting into the nitty gritty development. Story-boarding is a common method used to design. Documentation should include all moving parts, and how they are expected to interact with one another. If you establish what your parts are before you start trying to make them, you will reduce future refactoring and rewriting. To even further minimize your need to refactor and rewrite code, you should try to follow the [S.O.L.I.D. principles of object oriented programming](https://en.wikipedia.org/wiki/SOLID).
+## **Designing architecture** 
+Designing architecture first allows you to establish connections between functional game objects before getting into the nitty gritty development. Story-boarding is a common method used to design a game and can act as a proxy for architectural design if emphasis is put on individual moving parts of your game during this phase. This will reduce future needs to refactor and rewrite. To even further minimize your need to refactor and rewrite code, you should try to follow the [S.O.L.I.D. principles of object oriented programming](https://en.wikipedia.org/wiki/SOLID) throughout your entire development process.
 
 ## **Commenting** 
 Commenting your code second allows you to flesh out your design and ensure that it's doable. Writing 
