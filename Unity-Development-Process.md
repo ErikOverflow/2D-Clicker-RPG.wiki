@@ -13,7 +13,7 @@ When building my own code (in Unity, Python, or any language/framework), I like 
 Designing architecture first allows you to establish connections between functional game objects before getting into the nitty gritty development. Story-boarding is a common method used to design a game and can act as a proxy for architectural design if emphasis is put on individual moving parts of your game during this phase. This will reduce future needs to refactor and rewrite. To even further minimize your need to refactor and rewrite code, you should try to follow the [S.O.L.I.D. principles of object oriented programming](https://en.wikipedia.org/wiki/SOLID) throughout your entire development process.
 
 ## **Commenting** 
-Commenting your code second allows you to flesh out your design and ensure that it's doable. Writing 
+Commenting your code allows you to flesh out your design and templating your script/project as a whole. Writing 
 
 ~~~
 private void Update()
@@ -46,10 +46,10 @@ private void Update()
 
 As you can imagine, if I started to write and expand the code for this logic it would continually become more and more complex to refactor and rewrite.
 
-This allows us to have a high-level view of the code before we get into the complexities. We comment all of our codependent code first to suss the final design. Additionally, these comments should remain in the code so that we don't have to re-interpret it when we come back and look at it later. **Comments are not valuable because they can be written quickly. They are valuable because they can be changed or refactored quickly, and they provide a easy-to-read snapshot of the logical functionality of the code.** Commenting first costs a small amount of time up front, but provides a well-rounded template to develop from.
+This allows us to have a high-level view of the code before we get into the complexities. We comment all of our codependent code first to suss the final design. These comments can and should remain in the code so that we don't have to re-interpret it when we come back and look at it later. **Comments are not valuable because they can be written quickly. They are valuable because they can be changed or refactored quickly.** They also provide a easy-to-read snapshot of the logical functionality of the code. _Commenting first costs a small amount of time up front, but provides a well-rounded template to develop from._
 
 ## **Solution Design** 
-Solution Design is an optional step that can be skipped for simpler code, but is highly-suggested for more complex or highly interdependent code. During solution design, comments should be used to design solutions, taking into account their inputs, outputs, efficiency, and external dependencies. There should almost always be multiple solutions.
+Solution Design is an optional step that can be skipped for simpler code, but is highly-suggested for more complex or highly interdependent code. During solution design, comments should be translated into potential solutions, taking into account their inputs, outputs, efficiency, and external dependencies. There will almost always be multiple solutions.
 
 In our commented example above, we see that our Update() method needs to check if a player is grounded. There are many solutions to check for this, and each one will have an input and an output. We can:
 
@@ -98,3 +98,7 @@ private void Update()
     }
 }
 ~~~
+
+## **Last words**
+
+As I continue to update and refactor my code, I follow this process. This can slightly slow down development for the perfect coder, but for those who are prone to make mistakes (most people) this should provide a less frustrating development and refactoring process.
